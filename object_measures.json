@@ -1,0 +1,816 @@
+[
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "mXUyq",
+        "measure_index": 0,
+        "object_id": "0c28d19f-c746-477b-ac52-341b1c8bb77e",
+        "object_title": "Average Compensation by Country and Gender",
+        "object_type": "masterobject"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "uwmsJe",
+        "measure_index": 0,
+        "object_id": "BwdcDAB",
+        "object_title": "",
+        "object_type": "masterobject"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "ckPJmvF",
+        "measure_index": 0,
+        "object_id": "JcWdYN",
+        "object_title": "",
+        "object_type": "masterobject"
+    },
+    {
+        "expression": "sum(Salary)/1000000",
+        "is_master_item": false,
+        "label": "Wages Amount",
+        "library_id": null,
+        "measure_index": 0,
+        "object_id": "PcUPYu",
+        "object_title": "",
+        "object_type": "masterobject"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "tRVznA",
+        "measure_index": 0,
+        "object_id": "RamPB",
+        "object_title": "",
+        "object_type": "masterobject"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "ckPJmvF",
+        "measure_index": 0,
+        "object_id": "VDaF",
+        "object_title": "Employees by role",
+        "object_type": "masterobject"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "ckPJmvF",
+        "measure_index": 0,
+        "object_id": "YPAnY",
+        "object_title": "",
+        "object_type": "masterobject"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "ckPJmvF",
+        "measure_index": 0,
+        "object_id": "etupJJ",
+        "object_title": "Management Positions",
+        "object_type": "masterobject"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "GvBtRU",
+        "measure_index": 0,
+        "object_id": "jMWFZ",
+        "object_title": "Women percentage by job role",
+        "object_type": "masterobject"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "ckPJmvF",
+        "measure_index": 0,
+        "object_id": "jpmvJv",
+        "object_title": "# of Employee by Ethnicity",
+        "object_type": "masterobject"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "jcKxqdP",
+        "measure_index": 0,
+        "object_id": "mzWqRb",
+        "object_title": "",
+        "object_type": "masterobject"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "mXUyq",
+        "measure_index": 0,
+        "object_id": "pkQpR",
+        "object_title": "Avg Salary Gender Comparison",
+        "object_type": "masterobject"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "GvBtRU",
+        "measure_index": 0,
+        "object_id": "tjwYy",
+        "object_title": "",
+        "object_type": "masterobject"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "GvBtRU",
+        "measure_index": 0,
+        "object_id": "vLvhMuF",
+        "object_title": "Women in Management Positions by Ethnic Group",
+        "object_type": "masterobject"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "kESpX",
+        "measure_index": 0,
+        "object_id": "vSDhXK",
+        "object_title": "",
+        "object_type": "masterobject"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "mXUyq",
+        "measure_index": 0,
+        "object_id": "vmYVjBu",
+        "object_title": "Salary difference by gender and country",
+        "object_type": "masterobject"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "ckPJmvF",
+        "measure_index": 0,
+        "object_id": "f6628e48-2ca2-4aad-8bba-e9c19406a1e2",
+        "object_title": "New Hires and Terminations",
+        "object_type": "combochart"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "kESpX",
+        "measure_index": 1,
+        "object_id": "f6628e48-2ca2-4aad-8bba-e9c19406a1e2",
+        "object_title": "New Hires and Terminations",
+        "object_type": "combochart"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "tRVznA",
+        "measure_index": 2,
+        "object_id": "f6628e48-2ca2-4aad-8bba-e9c19406a1e2",
+        "object_title": "New Hires and Terminations",
+        "object_type": "combochart"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "EMvpN",
+        "measure_index": 0,
+        "object_id": "d93d3e7a-18f5-4648-be24-4bf1e6046d00",
+        "object_title": "Compensation Over Time",
+        "object_type": "linechart"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "ckPJmvF",
+        "measure_index": 0,
+        "object_id": "2972501f-4ed3-496a-92ca-f7bc8733511b",
+        "object_title": "Employees by Country",
+        "object_type": "barchart"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "ckPJmvF",
+        "measure_index": 0,
+        "object_id": "96a1299c-283c-4c39-9968-13b3879c82ef",
+        "object_title": "Employees by Role",
+        "object_type": "barchart"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "ckPJmvF",
+        "measure_index": 0,
+        "object_id": "b59464f5-4fa4-4c55-9872-f8dfaec366d7",
+        "object_title": "",
+        "object_type": "sn-text"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "kESpX",
+        "measure_index": 0,
+        "object_id": "89a8fde7-5acd-4c6a-a527-7f6103c6632f",
+        "object_title": "",
+        "object_type": "sn-text"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "tRVznA",
+        "measure_index": 0,
+        "object_id": "47061356-2cb3-4962-a779-67477ce26b6d",
+        "object_title": "",
+        "object_type": "sn-text"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "jcKxqdP",
+        "measure_index": 0,
+        "object_id": "24b368d9-7c30-48d1-8240-9b4c3760871a",
+        "object_title": "",
+        "object_type": "sn-text"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "GvBtRU",
+        "measure_index": 0,
+        "object_id": "df5d5837-7902-45a4-acb4-104db3b95918",
+        "object_title": "",
+        "object_type": "sn-text"
+    },
+    {
+        "expression": "sum(Salary)/1000000",
+        "is_master_item": false,
+        "label": "# of Employees",
+        "library_id": null,
+        "measure_index": 0,
+        "object_id": "d295156a-64ad-41f0-9f22-306a10f0139d",
+        "object_title": "",
+        "object_type": "sn-text"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "mXUyq",
+        "measure_index": 0,
+        "object_id": "a6157e96-5de4-486d-b405-701c9944c0e8",
+        "object_title": "",
+        "object_type": "sn-text"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "uwmsJe",
+        "measure_index": 0,
+        "object_id": "0223e135-5a1e-4c9a-b309-7adda952b9d9",
+        "object_title": "",
+        "object_type": "sn-text"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "GvBtRU",
+        "measure_index": 0,
+        "object_id": "af1708c3-d0fe-4463-bbe8-77897f79d9c8",
+        "object_title": "% of Women by Job Role",
+        "object_type": "barchart"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "GvBtRU",
+        "measure_index": 0,
+        "object_id": "6e2cd1f7-5495-4710-8875-147754893456",
+        "object_title": "% of Women by Country",
+        "object_type": "treemap"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "GvBtRU",
+        "measure_index": 0,
+        "object_id": "ef2acb92-ce6b-49c7-ab1f-3f477385cf2c",
+        "object_title": "% of Women in Management Positions",
+        "object_type": "barchart"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "GvBtRU",
+        "measure_index": 0,
+        "object_id": "c638160e-1c5a-415c-b4b0-f9643387a8e1",
+        "object_title": "Women by Job Role",
+        "object_type": "sn-table"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "FqEEq",
+        "measure_index": 1,
+        "object_id": "c638160e-1c5a-415c-b4b0-f9643387a8e1",
+        "object_title": "Women by Job Role",
+        "object_type": "sn-table"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "GvBtRU",
+        "measure_index": 0,
+        "object_id": "db3307ef-ea37-46f0-959b-f95569412c24",
+        "object_title": "Women by Country",
+        "object_type": "sn-table"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "FqEEq",
+        "measure_index": 1,
+        "object_id": "db3307ef-ea37-46f0-959b-f95569412c24",
+        "object_title": "Women by Country",
+        "object_type": "sn-table"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "GvBtRU",
+        "measure_index": 0,
+        "object_id": "5cb67220-ed78-473c-8387-ff069435d87e",
+        "object_title": "Women in Management Positions",
+        "object_type": "sn-table"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "FqEEq",
+        "measure_index": 1,
+        "object_id": "5cb67220-ed78-473c-8387-ff069435d87e",
+        "object_title": "Women in Management Positions",
+        "object_type": "sn-table"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "GvBtRU",
+        "measure_index": 0,
+        "object_id": "b3fd1dbe-45d6-4a56-8681-1204978ba741",
+        "object_title": "",
+        "object_type": "sn-text"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "ckPJmvF",
+        "measure_index": 0,
+        "object_id": "a812e578-5016-4e05-acb8-ef60b2548ae3",
+        "object_title": "Active Employees by Rating",
+        "object_type": "barchart"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "wFvggc",
+        "measure_index": 1,
+        "object_id": "a812e578-5016-4e05-acb8-ef60b2548ae3",
+        "object_title": "Active Employees by Rating",
+        "object_type": "barchart"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "EMvpN",
+        "measure_index": 0,
+        "object_id": "353d9b4f-126d-4263-a86a-529dbe08743d",
+        "object_title": "Total / Avg Compensation by Employee Rating",
+        "object_type": "combochart"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "mXUyq",
+        "measure_index": 1,
+        "object_id": "353d9b4f-126d-4263-a86a-529dbe08743d",
+        "object_title": "Total / Avg Compensation by Employee Rating",
+        "object_type": "combochart"
+    },
+    {
+        "expression": "avg([Salary])",
+        "is_master_item": false,
+        "label": "Compensation",
+        "library_id": null,
+        "measure_index": 0,
+        "object_id": "e9143e33-c145-4157-b0f3-38becfcd2a9b",
+        "object_title": "Employee Details",
+        "object_type": "sn-table"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "CGPkpvE",
+        "measure_index": 0,
+        "object_id": "ac2a8493-9d60-45e4-8b84-ebeadae4f48a",
+        "object_title": "Average Employee Satisfaction Score by Question Type",
+        "object_type": "piechart"
+    },
+    {
+        "expression": "sum(Salary)/1000000",
+        "is_master_item": false,
+        "label": "# of Employees",
+        "library_id": null,
+        "measure_index": 0,
+        "object_id": "39e78d15-5846-4337-896b-baf2165f5be0",
+        "object_title": "",
+        "object_type": "sn-text"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "mXUyq",
+        "measure_index": 0,
+        "object_id": "ff66bd52-bb0b-4918-ab4a-abd1f31d1353",
+        "object_title": "",
+        "object_type": "sn-text"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "uwmsJe",
+        "measure_index": 0,
+        "object_id": "f365d6bf-a043-442b-87f8-b5ba35eadea9",
+        "object_title": "",
+        "object_type": "sn-text"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "QMXY",
+        "measure_index": 0,
+        "object_id": "c2dc5a0a-61e7-4600-b14b-4672dec830ce",
+        "object_title": "",
+        "object_type": "sn-table"
+    },
+    {
+        "expression": "sum([# Program Completion])",
+        "is_master_item": false,
+        "label": "Program Completion",
+        "library_id": null,
+        "measure_index": 1,
+        "object_id": "c2dc5a0a-61e7-4600-b14b-4672dec830ce",
+        "object_title": "",
+        "object_type": "sn-table"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "StTQbT",
+        "measure_index": 2,
+        "object_id": "c2dc5a0a-61e7-4600-b14b-4672dec830ce",
+        "object_title": "",
+        "object_type": "sn-table"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "SadvyW",
+        "measure_index": 3,
+        "object_id": "c2dc5a0a-61e7-4600-b14b-4672dec830ce",
+        "object_title": "",
+        "object_type": "sn-table"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "QMXY",
+        "measure_index": 0,
+        "object_id": "f44bbf5a-c7ab-4b8a-9583-03c301ea6d8c",
+        "object_title": {
+            "qStringExpression": {
+                "qExpr": "='                   Training Progress by '&GroupDimensionLabel('Training Cyclic')"
+            }
+        },
+        "object_type": "barchart"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "ckPJmvF",
+        "measure_index": 0,
+        "object_id": "c613d84f-47da-412c-ba78-3dcb2fcae45e",
+        "object_title": "Percent of Employees and Program Completion by Course",
+        "object_type": "piechart"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "YgqHKPM",
+        "measure_index": 1,
+        "object_id": "c613d84f-47da-412c-ba78-3dcb2fcae45e",
+        "object_title": "Percent of Employees and Program Completion by Course",
+        "object_type": "piechart"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "SadvyW",
+        "measure_index": 0,
+        "object_id": "8e5eb637-ab93-403c-ba60-9c6839f7fb9d",
+        "object_title": "",
+        "object_type": "sn-text"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "StTQbT",
+        "measure_index": 0,
+        "object_id": "ae1cd9bb-b8e8-4c1e-9fe5-1e68a5b9be0e",
+        "object_title": "",
+        "object_type": "sn-text"
+    },
+    {
+        "expression": "sum([# Program Completion])/count(DISTINCT EmployeeCount)",
+        "is_master_item": false,
+        "label": "Completed Training ratio",
+        "library_id": null,
+        "measure_index": 0,
+        "object_id": "8a86f54b-46d1-4295-88ec-063a48ee9dbc",
+        "object_title": "",
+        "object_type": "sn-text"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "YgqHKPM",
+        "measure_index": 0,
+        "object_id": "879f15e4-5631-44d8-86fe-b958e21cb783",
+        "object_title": "",
+        "object_type": "sn-text"
+    },
+    {
+        "expression": "Count(Distinct Course_ID)",
+        "is_master_item": false,
+        "label": "Count(Distinct Course_ID)",
+        "library_id": null,
+        "measure_index": 0,
+        "object_id": "9f8b54b7-2ed7-4c49-bd3a-f37522751131",
+        "object_title": "",
+        "object_type": "sn-text"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "ckPJmvF",
+        "measure_index": 0,
+        "object_id": "51bf22c1-5afd-46df-a645-6e2d0750671f",
+        "object_title": "",
+        "object_type": "sn-text"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "WrJqgqk",
+        "measure_index": 0,
+        "object_id": "c6483d8a-0fc9-4784-a46c-a335ac9ea877",
+        "object_title": "Details",
+        "object_type": "sn-table"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "ckPJmvF",
+        "measure_index": 1,
+        "object_id": "c6483d8a-0fc9-4784-a46c-a335ac9ea877",
+        "object_title": "Details",
+        "object_type": "sn-table"
+    },
+    {
+        "expression": "count(Distinct EmployeeCount)/count(total Distinct EmployeeCount)",
+        "is_master_item": false,
+        "label": "Emp %",
+        "library_id": null,
+        "measure_index": 0,
+        "object_id": "528bfa48-0e3d-4de0-8572-afc16dffbd49",
+        "object_title": "% Employees by Ethnic Group",
+        "object_type": "treemap"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "ckPJmvF",
+        "measure_index": 0,
+        "object_id": "f071e2f7-5c96-402b-b42d-ab884765ba87",
+        "object_title": "Employees by Ethnic Group and Country",
+        "object_type": "barchart"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "mXUyq",
+        "measure_index": 0,
+        "object_id": "b934368d-bc7f-414e-8bec-a84904adfd8c",
+        "object_title": "Average Compensation by Country and Ethnicity",
+        "object_type": "barchart"
+    },
+    {
+        "expression": "((avg({<Gender={'Female'}>}Salary))/avg({<Gender={'Male'}>}Salary))-1",
+        "is_master_item": false,
+        "label": "Gender Gap (Women)",
+        "library_id": null,
+        "measure_index": 0,
+        "object_id": "24e035fb-3510-4082-9ef4-9ac377b038f2",
+        "object_title": "",
+        "object_type": "sn-text"
+    },
+    {
+        "expression": "avg({<Gender={'Female'}>}Salary)-avg({<Gender={'Male'}>}Salary)",
+        "is_master_item": false,
+        "label": "Gender Gap (Women)",
+        "library_id": null,
+        "measure_index": 0,
+        "object_id": "b612ef62-e4ad-48ba-87e9-458671bf10aa",
+        "object_title": "",
+        "object_type": "sn-text"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "mXUyq",
+        "measure_index": 0,
+        "object_id": "e5dc7899-14b1-4f62-b69d-252afa4a9ec4",
+        "object_title": "Average Compensation by Gender",
+        "object_type": "barchart"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "mXUyq",
+        "measure_index": 0,
+        "object_id": "7fb21b87-98cd-48da-8b4c-0748687b50d2",
+        "object_title": "Average Compensation by Management Position",
+        "object_type": "barchart"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "mXUyq",
+        "measure_index": 0,
+        "object_id": "65412743-0214-43e5-a357-0b6559da99ec",
+        "object_title": "Employee Tenure (years)",
+        "object_type": "barchart"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "SALdTY",
+        "measure_index": 0,
+        "object_id": "9c1a2c28-55c5-424f-ae43-a64cd783a1fb",
+        "object_title": "Average Compensation by Country and Gender",
+        "object_type": "barchart"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "PGZLXqg",
+        "measure_index": 1,
+        "object_id": "9c1a2c28-55c5-424f-ae43-a64cd783a1fb",
+        "object_title": "Average Compensation by Country and Gender",
+        "object_type": "barchart"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "GvBtRU",
+        "measure_index": 0,
+        "object_id": "71e600de-cf60-45d0-888d-1116db409020",
+        "object_title": "",
+        "object_type": "sn-text"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "ckPJmvF",
+        "measure_index": 0,
+        "object_id": "250c2edd-d3e9-41f1-a7fc-60bb294b44fc",
+        "object_title": "Employees by Gender",
+        "object_type": "piechart"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "ckPJmvF",
+        "measure_index": 0,
+        "object_id": "07aa4525-4edb-4f4b-945f-ecf03c0e0893",
+        "object_title": "Employees by Ethnic Group and Gender",
+        "object_type": "barchart"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "ckPJmvF",
+        "measure_index": 0,
+        "object_id": "2f3f64c8-04a0-46f2-94e7-474211f6a67f",
+        "object_title": "Employees by Country and Gender",
+        "object_type": "barchart"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "ckPJmvF",
+        "measure_index": 0,
+        "object_id": "68e934f7-720a-40a2-b18a-eaae190b7a04",
+        "object_title": "Employees by Role and Gender",
+        "object_type": "barchart"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "ckPJmvF",
+        "measure_index": 0,
+        "object_id": "a1d7ae8f-717f-4511-9e22-d9ef36d37b92",
+        "object_title": "Age Distribution by Gender",
+        "object_type": "barchart"
+    },
+    {
+        "expression": null,
+        "is_master_item": true,
+        "label": null,
+        "library_id": "ckPJmvF",
+        "measure_index": 0,
+        "object_id": "4561d94b-cbd7-4d49-b4a0-0721907ad8f6",
+        "object_title": "Employees by Department and Gender",
+        "object_type": "barchart"
+    }
+]
