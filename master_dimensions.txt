@@ -1,0 +1,291 @@
+MASTER DIMENSIONS
+=================
+
+Title: Ethnic Group
+ID: 1054e991-a4cb-4709-9ae2-6e3317a12eb9
+Grouping: N
+Fields: 
+Labels: 
+Description: 
+
+--------------------------------------------------------------------------------
+
+Title: Director
+ID: 2bc1a1a6-8d73-4ba2-9456-1205de24b77d
+Grouping: N
+Fields: 
+Labels: 
+Description: 
+
+--------------------------------------------------------------------------------
+
+Title: Organization Type
+ID: 596d2678-4a7a-409c-b9e6-069473da38ed
+Grouping: N
+Fields: 
+Labels: 
+Description: 
+
+--------------------------------------------------------------------------------
+
+Title: Developmental Program
+ID: 5a49bb40-ced4-4ba8-8a3c-04c5f0074e3b
+Grouping: N
+Fields: 
+Labels: 
+Description: 
+
+--------------------------------------------------------------------------------
+
+Title: Age
+ID: 64b314bd-2c9e-413f-91f6-3d13c0f44129
+Grouping: N
+Fields: 
+Labels: 
+Description: 
+
+--------------------------------------------------------------------------------
+
+Title: Course
+ID: 679e47ee-c163-4dea-afcc-dbd1ec2d5404
+Grouping: N
+Fields: 
+Labels: 
+Description: 
+
+--------------------------------------------------------------------------------
+
+Title: Recruiting Channel
+ID: 6dd96e55-fc44-42f1-bf1c-f954c1565a68
+Grouping: N
+Fields: 
+Labels: 
+Description: 
+
+--------------------------------------------------------------------------------
+
+Title: Course Type
+ID: 7356624c-5c74-4354-8dab-f90aeca2b6ea
+Grouping: N
+Fields: 
+Labels: 
+Description: 
+
+--------------------------------------------------------------------------------
+
+Title: Employee Name
+ID: CUG
+Grouping: N
+Fields: 
+Labels: 
+Description: 
+
+--------------------------------------------------------------------------------
+
+Title: Reporting Month
+ID: EnjjPj
+Grouping: N
+Fields: 
+Labels: 
+Description: 
+
+--------------------------------------------------------------------------------
+
+Title: Training Cyclic
+ID: GUMR
+Grouping: C
+Fields: 
+Labels: 
+Description: 
+
+--------------------------------------------------------------------------------
+
+Title: Job Role
+ID: KAhmGtK
+Grouping: N
+Fields: 
+Labels: 
+Description: 
+
+--------------------------------------------------------------------------------
+
+Title: Age Group
+ID: QVEtFU
+Grouping: N
+Fields: 
+Labels: 
+Description: 
+
+--------------------------------------------------------------------------------
+
+Title: Geography
+ID: a3786269-40ea-4249-95c7-73fbf396ade6
+Grouping: N
+Fields: 
+Labels: 
+Description: 
+
+--------------------------------------------------------------------------------
+
+Title: Country
+ID: a63f4fa0-0c9e-4122-aaae-be60f3f6cb04
+Grouping: N
+Fields: 
+Labels: 
+Description: 
+
+--------------------------------------------------------------------------------
+
+Title: Recruiting Source
+ID: b59dba68-804a-435c-bee4-997021b8c029
+Grouping: N
+Fields: 
+Labels: 
+Description: 
+
+--------------------------------------------------------------------------------
+
+Title: Department
+ID: b81f4141-37a8-44bc-bea4-df7bc7e29000
+Grouping: N
+Fields: 
+Labels: 
+Description: Job Family
+
+--------------------------------------------------------------------------------
+
+Title: Tenure
+ID: bVUTD
+Grouping: N
+Fields: 
+Labels: 
+Description: 
+
+--------------------------------------------------------------------------------
+
+Title: Job Family > Job
+ID: bsXmJy
+Grouping: H
+Fields: 
+Labels: 
+Description: Job exploration
+
+--------------------------------------------------------------------------------
+
+Title: Gender
+ID: c4eac37b-3c3c-47f8-a07d-3cb3b4d4fa46
+Grouping: N
+Fields: 
+Labels: 
+Description: 
+
+--------------------------------------------------------------------------------
+
+Title: Termination (Y/N)
+ID: c545359f-d699-408d-89b0-89ac3195003e
+Grouping: N
+Fields: 
+Labels: 
+Description: 
+
+--------------------------------------------------------------------------------
+
+Title: Tenure Group
+ID: c54f66a7-20a2-4c4f-a07e-d6a23b18dd0f
+Grouping: N
+Fields: 
+Labels: 
+Description: 
+
+--------------------------------------------------------------------------------
+
+Title: Management Role
+ID: ce22470b-fdb8-47a2-8f35-77613b6603f4
+Grouping: N
+Fields: 
+Labels: 
+Description: 
+
+--------------------------------------------------------------------------------
+
+Title: Organization
+ID: d45efbc0-ba37-42e5-90bb-a1f0a68f8424
+Grouping: N
+Fields: 
+Labels: 
+Description: 
+
+--------------------------------------------------------------------------------
+
+Title: Town or City
+ID: d6306e32-15bd-4778-87f6-a190327f02e5
+Grouping: N
+Fields: 
+Labels: 
+Description: 
+
+--------------------------------------------------------------------------------
+
+Title: Employee Type
+ID: e0873e61-5073-417b-b1df-f6ec1fba1df1
+Grouping: N
+Fields: 
+Labels: 
+Description: 
+
+--------------------------------------------------------------------------------
+
+Title: Organization Class
+ID: e5976e22-db20-4eaf-92e6-4ce3f60d5b34
+Grouping: N
+Fields: 
+Labels: 
+Description: 
+
+--------------------------------------------------------------------------------
+
+Title: VP
+ID: eb465ba1-d4a6-45ba-a5f2-4940c34962cc
+Grouping: N
+Fields: 
+Labels: 
+Description: 
+
+--------------------------------------------------------------------------------
+
+Title: Office
+ID: eqjhfv
+Grouping: N
+Fields: 
+Labels: 
+Description: 
+
+--------------------------------------------------------------------------------
+
+Title: Employee Rate Categorization
+ID: jnJRp
+Grouping: N
+Fields: 
+Labels: 
+Description: Employees ABCD classification
+
+--------------------------------------------------------------------------------
+
+Title: Termination Reason
+ID: vmbfWtz
+Grouping: N
+Fields: 
+Labels: 
+Description: 
+
+--------------------------------------------------------------------------------
+
+Title: Dev Prog > Course Type > Course
+ID: xrpNkQ
+Grouping: H
+Fields: 
+Labels: 
+Description: 
+
+--------------------------------------------------------------------------------
+
