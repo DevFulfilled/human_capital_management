@@ -1,0 +1,233 @@
+MASTER MEASURES
+===============
+
+Title: Score
+Label: Score
+ID: CGPkpvE
+Tags: great place to work, satisfaction, Survey
+
+Expression:
+avg(Score)
+
+--------------------------------------------------------------------------------
+
+Title: Wages Amount
+Label: Wages Amount
+ID: EMvpN
+Tags: 
+
+Expression:
+sum(Salary)
+
+--------------------------------------------------------------------------------
+
+Title: # of Women
+Label: # of Women
+ID: FqEEq
+Tags: 
+
+Expression:
+Count ({< [Gender] = {'Female'} >} DISTINCT EmployeeCount)
+
+--------------------------------------------------------------------------------
+
+Title: Women Employees Ratio
+Label: Women Employees Ratio
+ID: GvBtRU
+Tags: Employees, females, gender
+
+Expression:
+Count ({< [Gender] = {'Female'} >} DISTINCT EmployeeCount)/count(DISTINCT EmployeeCount)
+
+--------------------------------------------------------------------------------
+
+Title: Avg Male Compensation
+Label: Avg Male Compensation
+ID: PGZLXqg
+Tags: 
+
+Expression:
+avg({<Gender={'Male'}>} [Salary])
+
+--------------------------------------------------------------------------------
+
+Title: Training Completion Ratio
+Label: Training Completion Ratio
+ID: QMXY
+Tags: completion, employee, training
+
+Expression:
+(count([# Program Completion]) - sum([# Program Completion]))/count([# Program Completion])
+
+--------------------------------------------------------------------------------
+
+Title: New Hires ratio
+Label: New Hires ratio
+ID: Qeqn
+Tags: Employees, Hires
+
+Expression:
+(Count ({< [New Hires] = {'1'} >} DISTINCT EmployeeCount)/count(DISTINCT EmployeeCount))
+
+--------------------------------------------------------------------------------
+
+Title: Avg Female Compensation
+Label: Avg Female Compensation
+ID: SALdTY
+Tags: 
+
+Expression:
+avg({<Gender={'Female'}>} [Salary])*-1
+
+--------------------------------------------------------------------------------
+
+Title: Training Cost (Total)
+Label: Training Cost (Total)
+ID: SadvyW
+Tags: Cost, Training
+
+Expression:
+sum([Training Cost])
+
+--------------------------------------------------------------------------------
+
+Title: Training Hours (Total)
+Label: Training Hours (Total)
+ID: StTQbT
+Tags: Training
+
+Expression:
+sum([Training Hours])
+
+--------------------------------------------------------------------------------
+
+Title: % of Employees
+Label: % of Employees
+ID: WrJqgqk
+Tags: 
+
+Expression:
+count(Distinct EmployeeCount)/count(total Distinct EmployeeCount)
+
+--------------------------------------------------------------------------------
+
+Title: Training Completion
+Label: Training Completion
+ID: YgqHKPM
+Tags: Training
+
+Expression:
+sum([# Program Completion])
+
+--------------------------------------------------------------------------------
+
+Title: # of Employees
+Label: # of Employees
+ID: ckPJmvF
+Tags: Employees
+
+Expression:
+count(DISTINCT [EmployeeCount])
+
+--------------------------------------------------------------------------------
+
+Title: Training Hours (Avg)
+Label: Training Hours (Avg)
+ID: gApKKqj
+Tags: Training
+
+Expression:
+avg([Training Hours])
+
+--------------------------------------------------------------------------------
+
+Title: Completed Training ratio
+Label: Completed Training ratio
+ID: jcKxqdP
+Tags: Employees, Training
+
+Expression:
+sum([# Program Completion])/count(DISTINCT EmployeeCount)
+
+--------------------------------------------------------------------------------
+
+Title: Training Cost (Avg)
+Label: Training Cost (Avg)
+ID: jejcDr
+Tags: Cost, Training
+
+Expression:
+avg([Training Cost])
+
+--------------------------------------------------------------------------------
+
+Title: New Hires
+Label: New Hires
+ID: kESpX
+Tags: Employees, Hires
+
+Expression:
+Count ({< [New Hires] = {'1'} >} DISTINCT EmployeeCount)
+
+--------------------------------------------------------------------------------
+
+Title: Terminations Ratio
+Label: Terminations Ratio
+ID: kgcPFp
+Tags: Employees, Terminations
+
+Expression:
+(Count ({< [Terminated Employee] = {'1'} >} DISTINCT EmployeeCount)/count(DISTINCT EmployeeCount))
+
+--------------------------------------------------------------------------------
+
+Title: Avg Compensation
+Label: Avg Compensation
+ID: mXUyq
+Tags: Salary
+
+Expression:
+avg([Salary])
+
+--------------------------------------------------------------------------------
+
+Title: Terminations
+Label: Terminations
+ID: tRVznA
+Tags: Employees, Terminations
+
+Expression:
+Count ({< [Terminated Employee] = {'1'} >} DISTINCT EmployeeCount)
+
+--------------------------------------------------------------------------------
+
+Title: Employee Satisfaction Ratio
+Label: Employee Satisfaction Ratio
+ID: uwmsJe
+Tags: Employees, satisfaction
+
+Expression:
+avg(Score)
+
+--------------------------------------------------------------------------------
+
+Title: Attrition
+Label: Attrition
+ID: wFvggc
+Tags: Attrition, Employee
+
+Expression:
+Count ({< [Terminated Employee] = {'1'} >} DISTINCT [EmployeeCount])
+
+--------------------------------------------------------------------------------
+
+Title: # of Males
+Label: # of Males
+ID: yCJVNzE
+Tags: Employee, Gender, Male, Men
+
+Expression:
+Count ({< [Gender] = {'Male'} >} DISTINCT EmployeeCount)
+
+--------------------------------------------------------------------------------
+
